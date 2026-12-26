@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Accounting Individual (Sage Sole Trader)](https://sage.com)**  
-
-  Cloud bookkeeping and tax software tailored for sole traders and self-employed professionals featuring bank-feed categorization, receipt capture, invoicing, and Making Tax Digital (MTD) Self Assessment support.
-
-
-
-- **[Intuit QuickBooks Solopreneur (formerly QuickBooks Self-Employed)](https://intuit.com)**  
-
-  Cloud bookkeeping and tax estimation platform built for sole proprietors featuring automatic business/personal expense separation, GPS mileage tracking, invoicing, and quarterly tax estimates.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Intuitive cloud accounting software designed for freelancers and sole traders uniting branded invoicing, automated payment reminders, time tracking, project retainers, and expense receipts.
-
-
-
-- **[Wave Accounting](https://waveapps.com)**  
-
-  Accessible cloud accounting, invoicing, and receipt-scanning platform built for solo entrepreneurs and micro-businesses with double-entry bookkeeping and online payment links.
-
-
-
-- **[FreeAgent](https://freeagent.com)**  
-
-  Award-winning cloud accounting software built specifically for UK freelancers and sole traders featuring real-time Tax Timeline predictions, VAT/MTD filing, time tracking, and banking integrations.
-
-
-
-- **[Zoho Books](https://zoho.com)**  
-
-  Comprehensive cloud accounting software offering a generous free tier for micro-businesses with client portals, automated bank feeds, GST/VAT/Sales Tax compliance, and time/expense billing.
-
-
-
-- **[Hurdlr](https://hurdlr.com)**  
-
-  Automated mileage tracking, expense categorization, income stream logging, and real-time tax calculation app built for gig workers, realtors, and sole proprietors.
-
-
-
-- **[Keeper (Keeper Tax)](https://keepertax.com)**  
-
-  AI-assisted tax write-off discovery and filing app scanning bank/card feeds to flag deductible business expenses and streamline sole-proprietor tax preparation.
-
-
-
-- **[Found](https://found.com)**  
-
-  All-in-one business banking, bookkeeping, invoicing, and tax-saving platform engineered for self-employed workers featuring automatic tax-pocket withholding and Schedule C generation.
-
-
-
-- **[Lili](https://lili.co)**  
-
-  All-in-one business banking and accounting platform built specifically for freelancers and sole traders featuring automatic tax-bucket savings, expense categorization, and pre-filled tax reports.
+| Platform | Description | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- |
+| **[Sage Accounting Individual (Sage Sole Trader)](https://sage.com)** | Cloud bookkeeping and tax software tailored for sole traders and self-employed professionals featuring bank-feed categorization, receipt capture, invoicing, and Making Tax Digital (MTD) Self Assessment support. | Free tier; Paid starts at £7/month | Free forever (Sage Sole Trader Free): 5 sales invoices/month, 1 bank account, 25 auto-categorized transactions/month, manual receipt entry only, no P&L reports |
+| **[Intuit QuickBooks Solopreneur (formerly QuickBooks Self-Employed)](https://intuit.com)** | Cloud bookkeeping and tax estimation platform built for sole proprietors featuring automatic business/personal expense separation, GPS mileage tracking, invoicing, and quarterly tax estimates. | Free tier; Solopreneur starts at $20/month | Free forever (QuickBooks Free): 1 user, 1 bank account, 2 custom invoices/month, 1 estimate/month, 2 receipt uploads/month, 5 mileage trips/month (or 30-day full-access free trial on Solopreneur) |
+| **[FreshBooks](https://freshbooks.com)** | Intuitive cloud accounting software designed for freelancers and sole traders uniting branded invoicing, automated payment reminders, time tracking, project retainers, and expense receipts. | Lite starts at $23/month ($20.70/month billed annually) | 30-day free trial (full feature access, no credit card required); no free forever plan |
+| **[Wave Accounting](https://waveapps.com)** | Accessible cloud accounting, invoicing, and receipt-scanning platform built for solo entrepreneurs and micro-businesses with double-entry bookkeeping and online payment links. | Free Starter; Pro starts at $19/month ($190/year) | Free forever (Starter): unlimited invoices & estimates, manual CSV bank imports only (no automatic bank feeds or OCR receipt scanning) |
+| **[FreeAgent](https://freeagent.com)** | Award-winning cloud accounting software built specifically for UK freelancers and sole traders featuring real-time Tax Timeline predictions, VAT/MTD filing, time tracking, and banking integrations. | Sole Trader starts at £19/month (£190/year); free with eligible NatWest/RBS/Mettle account | 30-day free trial (max 10 emailed invoices/24 hrs, max 2 email recipients/customer, payment processors require live bank feed); no standalone free forever plan |
+| **[Zoho Books](https://zoho.com)** | Comprehensive cloud accounting software offering a generous free tier for micro-businesses with client portals, automated bank feeds, GST/VAT/Sales Tax compliance, and time/expense billing. | Free tier; Standard starts at $20/month ($15/month billed annually) | Free forever: businesses with annual revenue under $50,000 USD (or ₹25 Lakhs in India), 1 user + 1 accountant, max 1,000 invoices & 1,000 expenses/year |
+| **[Hurdlr](https://hurdlr.com)** | Automated mileage tracking, expense categorization, income stream logging, and real-time tax calculation app built for gig workers, realtors, and sole proprietors. | Free tier; Premium starts at $9.99/month ($99.99/year) | Free forever: unlimited semi-automatic mileage tracking (manual start/stop), manual income & expense entry (no bank sync or background auto-tracking) |
+| **[Keeper (Keeper Tax)](https://keepertax.com)** | AI-assisted tax write-off discovery and filing app scanning bank/card feeds to flag deductible business expenses and streamline sole-proprietor tax preparation. | Only Deductions $20/month; Standard $199/year | 14-day free trial (full exploration & bank/card scan, but no IRS tax e-filing and no deduction exports); no free forever plan |
+| **[Found](https://found.com)** | All-in-one business banking, bookkeeping, invoicing, and tax-saving platform engineered for self-employed workers featuring automatic tax-pocket withholding and Schedule C generation. | Free Standard; Found Plus starts at $35/month ($315/year) | Free forever (Standard): unlimited invoicing & bookkeeping, 0% APY, 1 free cash deposit/month ($2/deposit after; $2k/7-day & $4k/30-day cap), $15 outgoing domestic wires |
+| **[Lili](https://lili.co)** | All-in-one business banking and accounting platform built specifically for freelancers and sole traders featuring automatic tax-bucket savings, expense categorization, and pre-filled tax reports. | Free Core; Lili Pro starts at $15/month ($144/year) | Free forever (Lili Core): business checking & debit card only; automated tax-bucket savings, receipt capture, and accounting/invoicing require Pro or Smart |
 
 
 
