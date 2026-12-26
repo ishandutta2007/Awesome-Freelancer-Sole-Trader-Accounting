@@ -32,6 +32,7 @@ This repository tracks notable **SaaS/commercial platforms** and **open-source G
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⭐ Star History](#-star-history)
 - [⚠️ Disclaimer](#️-disclaimer)
 
@@ -129,6 +130,19 @@ Sorted by GitHub star count (descending):
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and follow the existing table/list formatting.
+
+---
+
+## 💖 Support
+
+Thank you for visiting and using **Awesome Freelancer & Sole Trader Accounting**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute improvements
+- 📢 **Share** it with fellow freelancers, sole traders, and independent consultants
+
+☕ If you'd like to support my open-source work, you can **[buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**!
 
 ---
 
